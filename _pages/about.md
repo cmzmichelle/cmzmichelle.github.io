@@ -1,6 +1,6 @@
 ---
-layout: About
-title: About
+layout: about
+title: about
 permalink: /
 subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc. The world is for us to experience – a coherent journey with visual, audio, physical and emotional surprises. Building bridges and connecting dots, culturally and intellectually!
 
