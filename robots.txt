@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://cmzmichelle.github.io/sitemap.xml
+Sitemap: https://cmzmichelle.github.io/github.io-econ/sitemap.xml
