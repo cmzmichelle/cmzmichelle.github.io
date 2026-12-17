@@ -1,10 +1,10 @@
 cv:
   name: (Michelle) Meizhu Chen
-  label: Scientist
+  label: Social Scientist
   email: cmz.michelle@econ.au.dk
   location: Aarhus, Denmark
   image: ""
-  summary: 
+  summary: What How Why
 
   social_networks:
     - network: X
@@ -17,7 +17,7 @@ cv:
   address:
     street: Universitetsbyen 51
     city: Aarhus C
-    region: 
+    region: Midjutland
     postalCode: 8000
     countryCode: DK
 
