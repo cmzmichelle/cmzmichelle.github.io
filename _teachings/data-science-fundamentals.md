@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Economics 1
-description: First year course for Business Economics students: introductory micro + macro
+description: "First year course for Business Economics students: introductory micro + macro"
 instructor: 
 year: 2026
 term: Fall
