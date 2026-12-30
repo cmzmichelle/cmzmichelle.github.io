@@ -28,69 +28,69 @@ cv:
         url: 
         area: Health Economics
         studyType: MPhil in Health Economics, Policy, and Management
-        start_date: 2022
-        end_date: 2024
+        start_date: 2022 Aug
+        end_date: 2024 Jun
         score: ""
-        courses: "Thesis: Marginal Student after an Exam Failure: Mental Health over Young Adulthood"
+        courses: 
         highlights:
-          - .
+          - "Thesis: Marginal Student after an Exam Failure: Mental Health over Young Adulthood"
           - Description 2.
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: University of British Columbia
+        location: Vancouver, BC, Canada
+        area: 
+        studyType: MA in Economics
+        start_date: 2020 Aug
+        end_date: 2021 Nov
         highlights:
-          - Description 1.
+          - "Summer Paper: The Finnish Economy, 1975-2020"
           - Description 2.
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - institution: McGill University
+        location: Montreal, QC, Canada
+        area: 
+        studyType: BA Major in Sociology and Major in Economics
+        start_date: 2016 Aug
+        end_date: 2020 Jun
         highlights:
-          - Relativity
-          - Description 2.
+          - "Honors Thesis in Sociology: Marxism and Ideology in China—Content analysis based on People’s Daily"
+          - Exchange semester (2018 Spring) at Faculty of Social Science and Faculty of Humanities, University of Copenhagen
+          - "Side paths explored: Finance, International Development"
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+    
+    Projects:
+      - name: The Intergenerational Effect of Debt Relief
+        summary: Using an examiner leniency design, we study how parental debt relief affects their children in their early adulthood.
         highlights:
-          - Description 1.
-          - Description 2.
+          - With Gustaf Bruze, Alexander Kjær Hilsløv, and Jonas Maibom
+          - Presented at ESPE 2026 (Helsinki), EALE 2026 (Barcelona)
+        start_date: 
+        end_date: 
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+     - name: Exam Failure and Marginal Students' Mental Health
+       summary: We study how a quasi-random draw of exam in the Norwegian education context affects the likelihood of exam failure and mental health of marginal students in their early adulthood.
+       highlights:
+          - With Anna Godøy
+          - 
+       start_date: 
+       end_date: 
+    
+     - name: Emotional Shock, Complications, and Untargeted Safety Net
+       summary: We study how a quasi-random draw of exam in the Norwegian education context affects the likelihood of exam failure and mental health of marginal students in their early adulthood.
+       highlights:
+          - Solo authored
+          - 
+       start_date: 
+       end_date: 
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
 
     Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
+      - company: Academic Conferences and Forums
+        position: Student Organizing Commitee and Reporting 
         location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+        start_date: 
+        end_date: 
+        summary: Co-organize Social Science related conferences and writing reports on events and academic presentations for public dissemination.
         highlights:
           - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
           - "Men of the year 2014 by Time magazine"
@@ -137,10 +137,10 @@ cv:
         summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
 
     Skills:
-      - name: Physics
-        level: Master
+      - name: Coding and Data analysis
+        level: Varied
         icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+        keywords: "R, SAS, STATA, MATLAB"
 
     Languages:
       - name: Mandrin Chinese
@@ -177,14 +177,43 @@ cv:
         issuer: Stanford University
         icon: fa-solid fa-envelope
 
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+    Experience:
+      - company: Institute for Advanced Study, Princeton University
+        position: Professor of Theoretical Physics
+        location: Princeton University, NJ
+        start_date: 1933
+        end_date: 1955
+        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Relativity
+          - Description 2.
+
+      - company: California Institute of Technology
+        position: Visiting Professor
+        location: Pasadena, California, US
+        start_date: 1933
+        end_date: 1933
+        highlights:
+          - Description 1.
+          - Description 2.
+
+      - company: Kaiser Wilhelm Institute for Physics
+        position: Director
+        location: Berlin, Germany
+        start_date: 1917
+        end_date: 1933
+
+      - company: Karl-Ferdinand University
+        position: Professor of Theoretical Physics
+        location: Prague, Czechoslovakia
+        start_date: 1911
+        end_date: 1917
+
+      - company: University of Zurich
+        position: Associate Professor of Theoretical Physics
+        location: Zurich, Switzerland
+        start_date: 1909
+        end_date: 1911
 
     References:
       - name: Professor John Doe
