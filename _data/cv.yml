@@ -67,21 +67,21 @@ cv:
         start_date: 
         end_date: 
 
-     - name: Exam Failure and Marginal Students' Mental Health
-       summary: We study how a quasi-random draw of exam in the Norwegian education context affects the likelihood of exam failure and mental health of marginal students in their early adulthood.
-       highlights:
+      - name: Exam Failure and Marginal Students' Mental Health
+        summary: We study how a quasi-random draw of exam in the Norwegian education context affects the likelihood of exam failure and mental health of marginal students in their early adulthood.
+        highlights:
           - With Anna Godøy
           - 
        start_date: 
        end_date: 
     
-     - name: Emotional Shock, Complications, and Untargeted Safety Net
-       summary: We study how a quasi-random draw of exam in the Norwegian education context affects the likelihood of exam failure and mental health of marginal students in their early adulthood.
-       highlights:
+      - name: Emotional Shock, Complications, and Untargeted Safety Net
+        summary: We study how a quasi-random draw of exam in the Norwegian education context affects the likelihood of exam failure and mental health of marginal students in their early adulthood.
+        highlights:
           - Solo authored
           - 
-       start_date: 
-       end_date: 
+        start_date: 
+        end_date: 
 
 
     Volunteer:
